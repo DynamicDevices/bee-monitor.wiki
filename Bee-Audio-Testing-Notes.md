@@ -121,7 +121,7 @@ Not entirely sure what it means except that the audio intensity does seem low as
 
 ![](https://i.ibb.co/QDqqhtr/image.png)
 
-If I take the "size" up this seems to clean up the image above 1KHz which is what I expect as the bees aren't making noises above that frequency (I read?)
+If I take the "size" up this seems to clean up the image above 1KHz which is what I expect as the bees aren't making noises above that frequency (From the manual: "In Spectrum, a larger size gives more accurate frequency resolution (narrow bands), but averages the result over a longer period of time (because more samples are needed for the calculation)")
 
 ![](https://i.ibb.co/y0cxLzf/image.png)
 
