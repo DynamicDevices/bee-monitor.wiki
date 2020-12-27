@@ -135,3 +135,12 @@ Plotting the spectrum again shows the same curve but louder so it seems more or 
 
 So I see `sox` is used to downsample the original input audio to 8kHz to make the output interesting (8/2Khz = 4kHz range). For bees I think the maximum we want is 1kHz so I downsampled to 2kHz which gave this interesting output.
 
+Then I looked at some of the writing on bees and it seems they tend to make noise up to about 550Hz so I downsammpled further.
+
+I also experimented with changing the quantisation and the audio intensity range.
+
+Lots of "waterfall" videos uploaded to the channel [here](https://www.youtube.com/channel/UCwxHGEpiTFUmLSt34Vv3cNw/videos)
+
+And one I like [here](https://www.youtube.com/watch?v=zp0K8J2TDaw)
+
+![](https://ibb.co/dm4KnsB) 
