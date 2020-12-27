@@ -103,4 +103,15 @@ ffmpeg -i output-audio.aac -c:a libmp3lame -ac 2 -b:a 190k -t 60 outputfile.mp3
 
 That gave me `Stream #0:0: Audio: mp3 (libmp3lame), 44100 Hz, stereo, fltp, 190 kb/s`
 
+So then I ran the script
+
+```
+./make-waterfall-video.sh -t "1Khz Sine Test" ~/Downloads/outputfile.mp3 
+```
+
+Which gave the the nice output video [here](https://www.youtube.com/watch?v=heMTlHhhzB0)
+
+![](https://i.ibb.co/XJ2c7Nt/image.png)
+
+
 
