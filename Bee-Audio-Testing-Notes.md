@@ -125,3 +125,8 @@ If I take the "size" up this seems to clean up the image above 1KHz which is wha
 
 ![](https://i.ibb.co/y0cxLzf/image.png)
 
+So then for the purposes of hearing this more easily I used the amplify effect with 20dB to go from a peak amplitude of -30dB to -10dB (I am not sure what this does in terms of the signal quality?)
+
+Plotting the spectrum again shows the same curve but louder so it seems more or less reasonable
+
+![](https://i.ibb.co/DQ81smp/image.png)
