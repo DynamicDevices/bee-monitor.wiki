@@ -10,7 +10,7 @@ Firstly I thought it would help to know how to generate an audio file with a sin
 ffmpeg -f lavfi -i "sine=frequency=1000:duration=5" -c:a pcm_s16le sine_test.wav
 ```
 
-I like the OpenSource (Audacity)[https://www.audacityteam.org] audio tool and I am sure it can do lots of things I am unaware of. So I tried loading my sine-wave WAV file into it...
+I like the OpenSource [Audacity](https://www.audacityteam.org) audio tool and I am sure it can do lots of things I am unaware of. So I tried loading my sine-wave WAV file into it...
 
 ![]( https://i.ibb.co/HFHG7ng/Screenshot-from-2020-12-27-17-54-46.png)
 
