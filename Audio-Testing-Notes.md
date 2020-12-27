@@ -7,7 +7,7 @@ Before I get started I want to try some basic things to get a handle on creating
 Firstly I thought it would help to know how to generate an audio file with a sine wave at a certain frequency. Googling around I see I can create a 1kHz sine wave for 5s using `FFMPEG` like this
 
 ```
-ffmpeg -f lavfi -i "sine=frequency=1000:duration=5" -c:a pcm_s16le sing_test.wav
+ffmpeg -f lavfi -i "sine=frequency=1000:duration=5" -c:a pcm_s16le sine_test.wav
 ```
 
 I like the OpenSource (Audacity)[https://www.audacityteam.org] audio tool and I am sure it can do lots of things I am unaware of. So I tried loading my sine-wave WAV file into it...
@@ -19,3 +19,62 @@ So that looks pretty good. Next I thought I would try plotting the spectrum for 
 ![](https://i.ibb.co/xYbmmjT/Screenshot-from-2020-12-27-17-57-32.png)
 
 So that all looks pretty good and I reckon I can move onto the next step
+
+## Waterfall Analysis
+
+I was recommendeded to take a look at a script to create a waterfall plot from an audio file.
+
+Details in Github [here](https://github.com/jdesbonnet/audio-to-waterfall-plot-video)
+
+So first off I'll clone this repo and see what I can do to generate a plot!
+
+Grab some dependencies and `git clone` the repo
+
+```
+$ sudo apt-get install parallel mencoder ffmpeg sox libsox-fmt-mp3 mp3info
+$ git clone https://github.com/jdesbonnet/audio-to-waterfall-plot-video
+```
+
+Edit the `make-waterfall-video.sh` file as it hardcodes locations for needed utilities
+
+```
+# Location of tools
+MP3INFO=mp3info
+SOX=sox
+#PARALLEL=/home/joe/Downloads/parallel-20140122/src/parallel 
+PARALLEL=parallel
+#FFMPEG=/var/tmp/ffmpeg-2.1.3/ffmpeg
+FFMEG=ffmpeg
+MENCODER=mencoder
+```
+
+Here's the help output
+
+```
+./make-waterfall-video.sh options... <mp3file>
+
+Options:
+
+ -c <credit> : will be displayed at bottom left (default credit to this script)
+ -t <title> : will be displayed centered on top (default none)
+ -d <seconds> : width of the spectrogram in seconds. Determines scroll speed. (default 1)
+ -r <frames-per-second> : Video frame rate (default 30)
+ -o <output-file> : name of output mp4 file (default output.mp4)
+ -h : display this message and exit
+ -v : display version and exit
+
+For more information see this blog post:
+http://jdesbonnet.blogspot.ie/2014/02/convert-mp3-to-scrolling-spectrum.html
+
+Or GitHub at https://github.com/jdesbonnet/audio-to-waterfall-plot-video
+```
+
+Now let's run it against our sine wave. First we need to convert to an mp3
+
+```
+ffmpeg -i sine_test.wav -vn -ar 44100 -ac 2 -b:a 192k sine_test.mp3
+```
+
+So that works and gets me an MP4 output which I have uploaded to YouTube [here](https://youtu.be/X-z1-lzKH30)
+
+I'm not entirely sure about what this is showing, particularly at the left at the start?
