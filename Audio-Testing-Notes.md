@@ -80,3 +80,27 @@ So that works and gets me an MP4 output which I have uploaded to YouTube [here](
 ![](https://i.ibb.co/7KnVPLR/Screenshot-from-2020-12-27-18-26-55.png)
 
 I'm not entirely sure about what this is showing, particularly at the left at the start?
+
+## Bee Noises
+
+Now I am going to try to look at the Bee sounds with the same technique.
+
+So I downloaded one of the live streams of the Bees from [YouTube](https://www.youtube.com/watch?v=ORuXbv9UKlU) using [YouTube Downloader](https://en.savefrom.net/1-youtube-video-downloader-4/)
+
+Then I stripped out the audio with `FFMPEG`
+
+```
+ffmpeg -i input-video.avi -vn -acodec copy output-audio.aac
+```
+
+That was showing me it was outputting AAC
+
+So then I converted this to MP3 (note the -t to limit the output to the first 60 seconds)
+
+```
+ffmpeg -i output-audio.aac -c:a libmp3lame -ac 2 -b:a 190k -t 60 outputfile.mp3
+```
+
+That gave me `Stream #0:0: Audio: mp3 (libmp3lame), 44100 Hz, stereo, fltp, 190 kb/s`
+
+
