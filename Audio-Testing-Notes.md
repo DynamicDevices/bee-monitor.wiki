@@ -77,4 +77,6 @@ ffmpeg -i sine_test.wav -vn -ar 44100 -ac 2 -b:a 192k sine_test.mp3
 
 So that works and gets me an MP4 output which I have uploaded to YouTube [here](https://youtu.be/X-z1-lzKH30)
 
+![](https://i.ibb.co/7KnVPLR/Screenshot-from-2020-12-27-18-26-55.png)
+
 I'm not entirely sure about what this is showing, particularly at the left at the start?
