@@ -130,3 +130,8 @@ So then for the purposes of hearing this more easily I used the amplify effect w
 Plotting the spectrum again shows the same curve but louder so it seems more or less reasonable
 
 ![](https://i.ibb.co/DQ81smp/image.png)
+
+## Running the Waterfall script again
+
+So I see `sox` is used to downsample the original input audio to 8kHz to make the output interesting (8/2Khz = 4kHz range). For bees I think the maximum we want is 1kHz so I downsampled to 2kHz which gave this interesting output.
+
