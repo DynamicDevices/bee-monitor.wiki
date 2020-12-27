@@ -113,5 +113,15 @@ Which gave the the nice output video [here](https://www.youtube.com/watch?v=heMT
 
 ![](https://i.ibb.co/XJ2c7Nt/image.png)
 
+## Back to Audacity
 
+Loading in the Bee audio and plotting again in Audacity I get the following.
+
+Not entirely sure what it means except that the audio intensity does seem low as I see here and it does seem concentrated down at the low end of the frequency spectrum.
+
+![](https://i.ibb.co/QDqqhtr/image.png)
+
+If I take the "size" up this seems to clean up the image above 1KHz which is what I expect as the bees aren't making noises above that frequency (I read?)
+
+![](https://i.ibb.co/y0cxLzf/image.png)
 
